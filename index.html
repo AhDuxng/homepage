@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facebook</title>
+  <link rel="icon" type="image/x-icon" href="https://static.xx.fbcdn.net/rsrc.php/y1/r/ay1hV6OlegS.ico" />
+  <!-- Font Awesome 6 Free (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════ HEADER ════════════════════════ -->
+  <header id="header">
+    <!-- LEFT -->
+    <div class="hdr-left">
+      <div class="fb-logo" style="display: flex; align-items: center; justify-content: center; background: none;">
+        <i class="fa-brands fa-facebook" style="color: #0866ff; font-size: 36px; line-height: 1;"></i>
+      </div>
+      <div class="search-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Tìm kiếm trên Facebook" />
+      </div>
+    </div>
+
+    <!-- CENTER -->
+    <nav class="hdr-center">
+      <!-- Home -->
+      <div class="nav-tab active" title="Trang chủ">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+          <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+        </svg>
+      </div>
+      <!-- Watch (TV/play outline) -->
+      <div class="nav-tab" title="Video">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <path d="M8 21h8M12 17v4"/>
+          <polygon fill="currentColor" stroke="none" points="10,8 10,14 16,11"/>
+        </svg>
+      </div>
+      <!-- Marketplace (storefront outline) -->
+      <div class="nav-tab" title="Marketplace">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+          <path d="M3 9l1-5h16l1 5"/>
+          <path d="M3 9a2 2 0 0 0 4 0 2 2 0 0 0 4 0 2 2 0 0 0 4 0 2 2 0 0 0 4 0"/>
+          <path d="M5 9v11h14V9"/>
+          <rect x="9" y="14" width="6" height="6"/>
+        </svg>
+      </div>
+      <!-- Groups (people outline) -->
+      <div class="nav-tab" title="Hồ sơ">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+          <circle cx="9" cy="7" r="3"/>
+          <path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/>
+          <circle cx="17" cy="8" r="2.5"/>
+          <path d="M21 21v-1.5a3.5 3.5 0 0 0-2.5-3.35"/>
+        </svg>
+      </div>
+      <!-- Gaming (controller outline) -->
+      <div class="nav-tab" title="Gaming">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="24" height="24">
+          <rect x="2" y="7" width="20" height="11" rx="4"/>
+          <path d="M7 11v4M5 13h4"/>
+          <circle cx="17" cy="12" r="1" fill="currentColor" stroke="none"/>
+          <circle cx="15" cy="14" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+    </nav>
+
+    <!-- RIGHT -->
+    <div class="hdr-right">
+      <div class="icon-btn" title="Menu">
+        <svg viewBox="0 0 44 44" width="20" height="20" fill="currentColor">
+          <circle cx="7" cy="7" r="6" />
+          <circle cx="22" cy="7" r="6" />
+          <circle cx="37" cy="7" r="6" />
+          <circle cx="7" cy="22" r="6" />
+          <circle cx="22" cy="22" r="6" />
+          <circle cx="37" cy="22" r="6" />
+          <circle cx="7" cy="37" r="6" />
+          <circle cx="22" cy="37" r="6" />
+          <circle cx="37" cy="37" r="6" />
+        </svg>
+      </div>
+      <div class="icon-btn" title="Messenger">
+        <i class="fa-brands fa-facebook-messenger" style="font-size:20px;"></i>
+      </div>
+      <div class="icon-btn" title="Thông báo">
+        <i class="fa-solid fa-bell" style="font-size:20px;"></i>
+      </div>
+      <div style="position: relative; margin-left: 4px; cursor: pointer;">
+        <img src="assets/images/profile_dung.png" alt="Avatar" class="avatar-sm" style="border: none;"
+          onerror="this.src='https://i.pravatar.cc/36?img=7'" />
+        <div
+          style="position:absolute; top:-4px; right:-4px; background:var(--red); color:#fff; border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:bold; border:2px solid var(--surface);">
+          1</div>
+        <div
+          style="position:absolute; bottom:-4px; right:-4px; background:var(--surface-2); border-radius:50%; width:16px; height:16px; display:flex; align-items:center; justify-content:center; border:2px solid var(--surface);">
+          <i class="fa-solid fa-chevron-down" style="font-size:9px; color:var(--text-primary);"></i></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════════════════ MAIN LAYOUT ════════════════════════ -->
+  <div id="layout">
+
+    <!-- ════════ LEFT SIDEBAR ════════ -->
+    <aside id="left-sidebar">
+      <!-- Profile -->
+      <div class="nav-item">
+        <img src="assets/images/profile_dung.png" alt="Avatar"
+          style="width:36px;height:36px;border-radius:50%;object-fit:cover;flex-shrink:0;"
+          onerror="this.src='https://i.pravatar.cc/36?img=7'" />
+        <span class="label">Pham Anh Dung</span>
+      </div>
+
+      <!-- Meta AI -->
+      <div class="nav-item">
+        <div class="meta-ai-icon">
+          <i class="fa-solid fa-circle-dot"></i>
+        </div>
+        <span class="label">Meta AI</span>
+      </div>
+
+      <!-- Manus AI -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:linear-gradient(135deg,#2563eb,#7c3aed);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-wand-magic-sparkles" style="font-size:16px;color:#fff;"></i>
+        </div>
+        <span class="label">Manus AI</span>
+      </div>
+
+      <!-- Bạn bè -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:#174ae4;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-user-group" style="font-size:16px;color:#fff;"></i>
+        </div>
+        <span class="label">Bạn bè</span>
+      </div>
+
+      <!-- Nhóm -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:#174ae4;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-layer-group" style="font-size:16px;color:#fff;"></i>
+        </div>
+        <span class="label">Nhóm</span>
+      </div>
+
+      <!-- Kỷ niệm -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:linear-gradient(135deg,#c2185b,#9c27b0);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-clock-rotate-left" style="font-size:16px;color:#fff;"></i>
+        </div>
+        <span class="label">Kỷ niệm</span>
+      </div>
+
+      <!-- Đã lưu -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:#7b1fa2;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-bookmark" style="font-size:16px;color:#fff;"></i>
+        </div>
+        <span class="label">Đã lưu</span>
+      </div>
+
+      <!-- Thước phim -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:#d32f2f;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-film" style="font-size:16px;color:#fff;"></i>
+        </div>
+        <span class="label">Thước phim</span>
+      </div>
+
+      <!-- Xem thêm -->
+      <div class="nav-item">
+        <div class="icon-wrap"
+          style="background:var(--surface-2);width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+          <i class="fa-solid fa-chevron-down" style="font-size:14px;color:var(--text-primary);"></i>
+        </div>
+        <span class="label">Xem thêm</span>
+      </div>
+
+      <div class="nav-divider"></div>
+
+      <!-- Lối tắt của bạn -->
+      <div class="sidebar-section-title">Lối tắt của bạn</div>
+
+      <div class="nav-item">
+        <div
+          style="width:36px;height:36px;border-radius:8px;background:#174ae4;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px;">
+          🎓</div>
+        <span class="label">Góc Thông Tin Phenikaa</span>
+      </div>
+
+      <div class="nav-item">
+        <div
+          style="width:36px;height:36px;border-radius:8px;background:#1565C0;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px;">
+          🏠</div>
+        <span class="label">Cho thuê nhà nguyên căn tại hà đông</span>
+      </div>
+
+      <div class="nav-item">
+        <div
+          style="width:36px;height:36px;border-radius:8px;background:#c62828;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:15px;">
+          📚</div>
+        <span class="label">OVIP72_CHAM TOEIC_T2+T5 (20H05-21H35)</span>
+      </div>
+
+      <div class="nav-item">
+        <div
+          style="width:36px;height:36px;border-radius:8px;background:#2e7d32;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:18px;">
+          🎓</div>
+        <span class="label">Sinh Viên Trường Đại học Phenikaa</span>
+      </div>
+
+      <div class="nav-item">
+        <div
+          style="width:36px;height:36px;border-radius:8px;background:#6a1b9a;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:16px;">
+          💻</div>
+        <span class="label">Insidegram | Yêu Tech 💻</span>
+      </div>
+    </aside>
+
+    <!-- ════════ FEED ════════ -->
+    <main id="feed">
+      <div class="feed-inner">
+
+        <!-- STORIES -->
+        <div class="stories-row">
+          <!-- Create story -->
+          <div class="story-create">
+            <div class="sc-top">
+              <img src="assets/images/profile_dung.png" alt="You"
+                onerror="this.src='https://images.unsplash.com/photo-1533167649158-6d508895b680?w=200'" />
+              <div class="sc-plus"><i class="fa-solid fa-plus"></i></div>
+            </div>
+            <div class="sc-bottom">Tạo tin</div>
+          </div>
+
+          <!-- Story 1 -->
+          <div class="story-card">
+            <img class="story-bg" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" alt="" />
+            <div class="story-overlay"></div>
+            <div class="story-avatar-wrap">
+              <div class="story-avatar-ring">
+                <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=80" alt="" />
+              </div>
+            </div>
+            <div class="story-name">Anh Ngọc Nguyễn</div>
+          </div>
+
+          <!-- Story 2 -->
+          <div class="story-card">
+            <img class="story-bg" src="assets/images/story_1.png" alt=""
+              onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200'" />
+            <div class="story-overlay"></div>
+            <div class="story-avatar-wrap">
+              <div class="story-avatar-ring">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80" alt="" />
+              </div>
+            </div>
+            <div class="story-name">Nhungg Lê</div>
+          </div>
+
+          <!-- Story 3 -->
+          <div class="story-card">
+            <img class="story-bg" src="assets/images/story_2.png" alt=""
+              onerror="this.src='https://images.unsplash.com/photo-1521119989659-a83eee488004?w=200'" />
+            <div class="story-overlay"></div>
+            <div class="story-avatar-wrap">
+              <div class="story-avatar-ring">
+                <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=80" alt="" />
+              </div>
+            </div>
+            <div class="story-name">Nguyen Ngoc Diep</div>
+          </div>
+
+          <!-- Story 4 -->
+          <div class="story-card">
+            <img class="story-bg" src="https://images.unsplash.com/photo-1614624532983-4ce91e1af4c4?w=200" alt="" />
+            <div class="story-overlay"></div>
+            <div class="story-avatar-wrap">
+              <div class="story-avatar-ring">
+                <img src="https://images.unsplash.com/photo-1526510747491-58f928ec870f?w=80" alt="" />
+              </div>
+            </div>
+            <div class="story-name">Phương Trần</div>
+          </div>
+
+          <!-- Story 5 (arrow) -->
+          <div class="story-card"
+            style="display:flex;align-items:center;justify-content:center;background:var(--surface-2);max-width:48px;flex:0 0 48px;border-radius:var(--radius-lg);">
+            <i class="fa-solid fa-chevron-right" style="color:var(--text-primary);font-size:18px;"></i>
+          </div>
+        </div>
+
+        <!-- CREATE POST -->
+        <div class="create-post">
+          <div class="cp-top">
+            <img src="assets/images/profile_dung.png" alt="Avatar"
+              style="width:40px;height:40px;border-radius:50%;object-fit:cover;flex-shrink:0;"
+              onerror="this.src='https://i.pravatar.cc/40?img=7'" />
+            <div class="cp-input">Dung ơi, bạn đang nghĩ gì thế?</div>
+            <div class="cp-icons">
+              <div class="cp-icon-btn"><i class="fa-solid fa-video"></i></div>
+              <div class="cp-icon-btn"><i class="fa-regular fa-image"></i></div>
+              <div class="cp-icon-btn"><i class="fa-regular fa-face-smile"></i></div>
+            </div>
+          </div>
+          <div class="cp-bottom">
+            <div class="cp-action">
+              <i class="fa-solid fa-video" style="color:#f02849;"></i>
+              Video trực tiếp
+            </div>
+            <div class="cp-action">
+              <i class="fa-regular fa-image" style="color:#45bd62;"></i>
+              Ảnh/video
+            </div>
+            <div class="cp-action">
+              <i class="fa-regular fa-face-smile" style="color:#f7b928;"></i>
+              Cảm xúc/hoạt động
+            </div>
+          </div>
+        </div>
+
+        <!-- POST CARD 1: Insidegram -->
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-user-info">
+              <img class="post-avatar" src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=80"
+                alt="Insidegram" onerror="this.src='https://i.pravatar.cc/40?img=3'" />
+              <div class="post-meta">
+                <div class="post-author">
+                  Insidegram | Yêu Tech 💻
+                  <span class="verified"><i class="fa-solid fa-circle-check" style="font-size:14px;"></i></span>
+                </div>
+                <div class="post-group">
+                  Lâm Tùng Dương · <span class="post-time">36 phút ·</span>
+                  <i class="fa-solid fa-earth-asia"></i>
+                </div>
+              </div>
+            </div>
+            <div class="post-header-actions">
+              <div class="icon-btn"><i class="fa-solid fa-ellipsis"></i></div>
+              <div class="icon-btn"><i class="fa-solid fa-xmark"></i></div>
+            </div>
+          </div>
+          <div class="post-body">
+            Member mới xin dc góp vui ạ , chúc ae tối CN vui vẻ 🌧️
+          </div>
+          <img class="post-image" src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=680" alt="Post" />
+          <div class="post-reactions">
+            <div class="emoji-row">
+              <span style="font-size:16px;">👍❤️😆</span>
+              <span>126</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <span class="comment-share-count">34 bình luận</span>
+              <span class="comment-share-count">12 lượt chia sẻ</span>
+            </div>
+          </div>
+          <div class="post-actions">
+            <div class="post-action-btn">
+              <i class="fa-regular fa-thumbs-up"></i> Thích
+            </div>
+            <div class="post-action-btn">
+              <i class="fa-regular fa-comment"></i> Bình luận
+            </div>
+            <div class="post-action-btn">
+              <i class="fa-solid fa-share"></i> Chia sẻ
+            </div>
+          </div>
+        </div>
+
+        <!-- POST CARD 2: Nguyễn Thị Thảo -->
+        <div class="post-card">
+          <div class="post-header">
+            <div class="post-user-info">
+              <img class="post-avatar" src="assets/images/user_thao.png" alt="Thảo"
+                onerror="this.src='https://i.pravatar.cc/40?img=5'" />
+              <div class="post-meta">
+                <div class="post-author">
+                  Nguyễn Thị Thảo
+                  <span class="verified"><i class="fa-solid fa-circle-check" style="font-size:14px;"></i></span>
+                </div>
+                <div class="post-group">
+                  <span class="post-time">4 giờ ·</span>
+                  <i class="fa-solid fa-earth-asia"></i>
+                </div>
+              </div>
+            </div>
+            <div class="post-header-actions">
+              <div class="icon-btn"><i class="fa-solid fa-ellipsis"></i></div>
+              <div class="icon-btn"><i class="fa-solid fa-xmark"></i></div>
+            </div>
+          </div>
+          <div class="post-body">
+            Thế còn anh?<br />
+            So với những thứ anh thích , em có đứng ở vị trí đầu tiên không?...
+            <span class="see-more">Xem thêm</span>
+          </div>
+          <img class="post-image" src="assets/images/post_cherry_blossom.png" alt="Hoa anh đào"
+            onerror="this.src='https://images.unsplash.com/photo-1522383225653-ed111181a951?w=680'" />
+          <div class="post-reactions">
+            <div class="emoji-row">
+              <span style="font-size:16px;">❤️👍😢</span>
+              <span>2,4K</span>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <span class="comment-share-count">312 bình luận</span>
+              <span class="comment-share-count">45 lượt chia sẻ</span>
+            </div>
+          </div>
+          <div class="post-actions">
+            <div class="post-action-btn">
+              <i class="fa-regular fa-thumbs-up"></i> Thích
+            </div>
+            <div class="post-action-btn">
+              <i class="fa-regular fa-comment"></i> Bình luận
+            </div>
+            <div class="post-action-btn">
+              <i class="fa-solid fa-share"></i> Chia sẻ
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- ════════ RIGHT SIDEBAR ════════ -->
+    <aside id="right-sidebar">
+
+      <!-- Sponsored -->
+      <div class="rs-section">
+        <div class="rs-section-title">Được tài trợ</div>
+
+        <div class="ad-card">
+          <img class="ad-thumb" src="assets/images/ad_mongodb.png" alt="MongoDB"
+            onerror="this.src='https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=120'" />
+          <div class="ad-info">
+            <div class="ad-title">You've just started —don't stop now!</div>
+            <div class="ad-url">mongodb.com</div>
+          </div>
+        </div>
+
+        <div class="ad-card">
+          <img class="ad-thumb" src="assets/images/ad_byteplus.png" alt="BytePlus"
+            onerror="this.src='https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=120'" />
+          <div class="ad-info">
+            <div class="ad-title">ECS, CDN &amp; GPU Cloud</div>
+            <div class="ad-url">byteplus.com</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rs-divider"></div>
+
+      <!-- Friend Requests -->
+      <div class="rs-section">
+        <div class="rs-section-header">
+          <span class="title">Lời mời kết bạn</span>
+          <span class="see-all">Xem tất cả</span>
+        </div>
+
+        <div class="friend-req">
+          <img class="friend-req-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=120"
+            alt="Tran Huyen Trang" onerror="this.src='https://i.pravatar.cc/62?img=12'" />
+          <div class="friend-req-info">
+            <div class="friend-req-name">Tran Huyen Trang</div>
+            <div class="friend-req-sub">Có 2,1K người theo dõi</div>
+            <span class="friend-req-time">1 giờ</span>
+            <div class="friend-btn-row">
+              <button class="btn-confirm">Xác nhận</button>
+              <button class="btn-delete">Xóa</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rs-divider"></div>
+
+      <!-- Contacts -->
+      <div class="rs-section">
+        <div class="rs-section-header">
+          <span class="title">Người liên hệ</span>
+          <div class="rs-icon-row">
+            <div class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <div class="icon-btn"><i class="fa-solid fa-ellipsis"></i></div>
+          </div>
+        </div>
+
+        <!-- Meta AI -->
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <div class="meta-ai-icon" style="width:36px;height:36px;">
+              <i class="fa-solid fa-circle-dot" style="font-size:16px;"></i>
+            </div>
+            <div class="contact-online-dot"></div>
+          </div>
+          <span class="contact-name">Meta AI <span class="verified-dot"></span></span>
+        </div>
+
+        <!-- Nguyễn Chương -->
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://i.pravatar.cc/36?img=8" alt="Nguyễn Chương" />
+            <div class="contact-online-dot"></div>
+          </div>
+          <span class="contact-name">Nguyễn Chương</span>
+          <span class="contact-badge">1</span>
+        </div>
+
+        <!-- Vu Thao Ngoc -->
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80" alt="Vu Thao Ngoc" />
+            <div class="contact-online-dot"></div>
+          </div>
+          <span class="contact-name">Vu Thao Ngoc</span>
+        </div>
+
+        <!-- Ân Phạm -->
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://i.pravatar.cc/36?img=14" alt="Ân Phạm" />
+            <div class="contact-online-dot"></div>
+          </div>
+          <span class="contact-name">Ân Phạm</span>
+        </div>
+
+        <!-- Thêm vài người nữa -->
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://i.pravatar.cc/36?img=22" alt="Minh Hằng" />
+            <div class="contact-online-dot"></div>
+          </div>
+          <span class="contact-name">Ngô Thị Minh Hằng</span>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-avatar-wrap">
+            <img src="https://i.pravatar.cc/36?img=31" alt="Trịnh Minh Ánh" />
+          </div>
+          <span class="contact-name">Trịnh T. Minh Ánh</span>
+        </div>
+
+      </div>
+    </aside>
+
+  </div><!-- end #layout -->
+
+  <!-- Floating compose -->
+  <div class="float-compose">
+    <i class="fa-regular fa-pen-to-square"></i>
+  </div>
+
+</body>
+
+</html>
